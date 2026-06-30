@@ -1,0 +1,60 @@
+/* Executive Agency Theme Palette */
+:root {
+    --navbar-bg: #0A2540;      /* Deep Federal Navy Blue */
+    --sidebar-bg: #0A2540;     /* Matching Navy Blue for a unified navigation panel */
+    --content-bg: #F5EFD6;     /* Warm, rich cream background for the main reading area */
+    --accent-color: #BF9B30;   /* Executive Gold for active highlights */
+    --border-color: #E6E4E0;   /* Muted cream-grey borders to blend cleanly */
+}
+
+/* Apply the rich cream background to the entire page canvas */
+body,
+.quarto-page-container,
+#quarto-content,
+.page-columns,
+main.content {
+    background-color: var(--content-bg) !important;
+}
+
+/* Style the top header navbar */
+.navbar {
+    background-color: var(--navbar-bg) !important;
+    border-bottom: 3px solid var(--accent-color) !important; /* Gold accent line */
+}
+
+.navbar-title, .nav-link, .navbar-brand {
+    color: #ffffff !important;
+}
+
+/* Style the sidebar navigation menu (Navy Blue) */
+#quarto-sidebar, .sidebar {
+    background-color: var(--sidebar-bg) !important;
+    border-right: 1px solid var(--border-color);
+}
+
+/* Force all text and icons inside the navy sidebar to be clean white */
+#quarto-sidebar .sidebar-item-text,
+#quarto-sidebar .sidebar-navigation-title,
+#quarto-sidebar .sidebar-menu-text,
+#quarto-sidebar .chapter-number,
+#quarto-sidebar a {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+/* Highlight the active chapter in the sidebar with a subtle background and gold left border */
+.sidebar-item-container .active,
+#quarto-sidebar a.active {
+    background-color: rgba(255, 255, 255, 0.1) !important; /* Semi-transparent white overlay */
+    border-left: 4px solid var(--accent-color) !important;    /* Gold border */
+    color: #ffffff !important;
+}
+
+/* Polish the Policy Memo Blockquotes to look like official document callouts */
+blockquote {
+    border-left: 4px solid var(--navbar-bg);
+    background-color: #F3EFE9; /* Slightly darker cream-taupe for callout contrast */
+    padding: 15px;
+    font-style: italic;
+    color: #2D3748;
+}

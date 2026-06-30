@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: docs  # Crucial: Tells Quarto to build the website inside a folder called "docs"
+
+website:
+  title: "Aviation Consumer Complaint Analysis"
+  sidebar:
+    style: "docked"
+    search: true    # Adds a search bar to your portfolio site!
+    contents:
+      - text: "Executive Summary"
+        file: index.ipynb
+      - text: "1. Data Cleaning"
+        file: 01_datacleaning.ipynb
+      - text: "1. Trend & Carrier Analysis"
+        file: 02_analysis.ipynb
+      - text: "2. Route & Geospatial Mapping"
+        file: 03_visualizations.ipynb
+      - text: "3. DOT Policy Memo"
+        file: 04_policymemo.ipynb
+
+format:
+  html:
+    theme:
+      - cosmo
+    toc: true
+    toc-title: "On This Page"
+    code-fold: true
+    code-tools: true
+    css: styles.css
+    mainfont: "Georgia"                # Gives the text that classic, authoritative policy report look
+    headerfont: "Helvetica Neue"  # Modern, clean look for titles and navigation
+    fontcolor: "#1a1a1a"                       # Soft black text for optimal readability
+    linkcolor: "#003366"                       # Classic deep navy for inline links
